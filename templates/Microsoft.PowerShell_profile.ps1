@@ -4,6 +4,8 @@ $PSDefaultParameterValues['Set-Content:Encoding'] = 'utf8'
 [console]::OutputEncoding = [System.Text.Encoding]::UTF8
 $OutputEncoding = [System.Text.Encoding]::UTF8
 
+$env:DOCKER_CLI_HINTS=$false
+
 function Global:Reset-IP {
   ipconfig /release
   ipconfig /release6
